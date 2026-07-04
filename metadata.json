@@ -1,0 +1,6 @@
+{
+  "name": "Stress Level Detection Platform",
+  "description": "Full-stack health platform providing real-time physiological stress index prediction, questionnaire scoring, AI journal sentiment analysis, and a chatbot coach using Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
